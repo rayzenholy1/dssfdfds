@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Search:</h1>
+        
+        <form id="searchForm">
+            <div class="form-group">
+                <label for="title">Title:</label>
+                <input type="text" id="title" placeholder="Enter movie title..." required>
+            </div>
+            
+            <div class="form-group">
+                <label for="type">Type:</label>
+                <select id="type">
+                    <option value="movie">Movie</option>
+                    <option value="series">Series</option>
+                    <option value="episode">Episode</option>
+                </select>
+            </div>
+
+            <button type="submit" id="searchBtn">Search</button>
+        </form>
+
+        <div id="resultsContainer">
+            <h3>Films:</h3>
+            <div id="moviesList" class="movies-grid"></div>
+            <div id="pagination" class="pagination"></div>
+        </div>
+
+        <div id="detailsContainer" style="display: none;">
+            <h3>Film info:</h3>
+            <div id="movieDetails" class="details-card"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
